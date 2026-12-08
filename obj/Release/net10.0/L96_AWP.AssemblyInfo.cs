@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("L96_AWP")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+316a472af28d4f830ea7107237ea570700d8bfa7")]
 [assembly: System.Reflection.AssemblyProductAttribute("L96_AWP")]
 [assembly: System.Reflection.AssemblyTitleAttribute("L96_AWP")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

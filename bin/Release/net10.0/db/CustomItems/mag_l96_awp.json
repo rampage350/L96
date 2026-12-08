@@ -1,0 +1,50 @@
+{
+  "50ddf260bf7a8dbcd2e25d0b": {
+    "itemTplToClone": "5fc23426900b1d5091531e15",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "mags/mag_l96_standard.bundle",
+        "rcid": ""
+      },
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 1
+    },
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "fleaPriceRoubles": 24000,
+    "handbookPriceRoubles": 20000,
+    "locales": {
+      "en": {
+        "name": "L96 Standard",
+        "shortName": "L96 Std",
+        "description": "Standard 10-round magazine for the L96."
+      }
+    }
+  },
+  "0497cc56b8027f1a9e2819cd": {
+    "itemTplToClone": "5fc23426900b1d5091531e15",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "mags/mag_l96_large_mag.bundle",
+        "rcid": ""
+      },
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 1
+    },
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "fleaPriceRoubles": 42000,
+    "handbookPriceRoubles": 35000,
+    "locales": {
+      "en": {
+        "name": "L96 Large Mag",
+        "shortName": "L96 Large",
+        "description": "Extended 20-round magazine for the L96."
+      }
+    }
+  }
+}

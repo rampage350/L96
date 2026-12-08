@@ -27,3 +27,4 @@ E:\RANDOM BULL\GAMES\TARKOV MOD\TEST\L96_AWP\bin\Release\net10.0\bundles\mods\l9
 E:\RANDOM BULL\GAMES\TARKOV MOD\TEST\L96_AWP\bin\Release\net10.0\bundles\skins\skin_l96_asimov.bundle
 E:\RANDOM BULL\GAMES\TARKOV MOD\TEST\L96_AWP\bin\Release\net10.0\bundles\skins\skin_l96_atheris.bundle
 E:\RANDOM BULL\GAMES\TARKOV MOD\TEST\L96_AWP\bin\Release\net10.0\bundles\skins\skin_l96_dragonlore.bundle
+E:\RANDOM BULL\GAMES\TARKOV MOD\TEST\L96_AWP\bin\Release\net10.0\bundles\skins\mag_l96_standard.bundle
