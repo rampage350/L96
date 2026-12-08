@@ -1,0 +1,73 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- SPT 4.1.x -> .NET 10 -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>L96_AWP</AssemblyName>
+    <RootNamespace>L96AWP</RootNamespace>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <EnableDynamicLoading>true</EnableDynamicLoading>
+    <!-- WTT-ServerCommonLib.dll is searched in: this folder, libs\, or pass /p:WttDll="full\path\WTT-ServerCommonLib.dll" -->
+    <!-- the game folder (EscapeFromTarkov.exe + BepInEx\): the client plugin in Client\ is built against it and installed into BepInEx\plugins\L96ScopeSound. Override: /p:GameDir="D:\Games\EFT" -->
+    <GameDir Condition="'$(GameDir)' == ''">E:\GAMES\EscapeFromTarkov</GameDir>
+    <WttDll Condition="'$(WttDll)' == '' And Exists('$(MSBuildProjectDirectory)\WTT-ServerCommonLib.dll')">$(MSBuildProjectDirectory)\WTT-ServerCommonLib.dll</WttDll>
+    <WttDll Condition="'$(WttDll)' == '' And Exists('$(MSBuildProjectDirectory)\libs\WTT-ServerCommonLib.dll')">$(MSBuildProjectDirectory)\libs\WTT-ServerCommonLib.dll</WttDll>
+    <WttDll Condition="'$(WttDll)' == '' And Exists('$(MSBuildProjectDirectory)\libs\WTTServerCommonLib.dll')">$(MSBuildProjectDirectory)\libs\WTTServerCommonLib.dll</WttDll>
+  </PropertyGroup>
+
+  <!-- Client\ is a separate net472 BepInEx plugin (own csproj): keep it out of the server dll -->
+  <ItemGroup>
+    <Compile Remove="Client\**" />
+    <EmbeddedResource Remove="Client\**" />
+    <None Remove="Client\**" />
+  </ItemGroup>
+
+  <!-- Server\ is an old overlay copy (its files are now merged into the project root): never compile it -->
+  <ItemGroup>
+    <Compile Remove="Server\**" />
+    <EmbeddedResource Remove="Server\**" />
+    <None Remove="Server\**" />
+  </ItemGroup>
+
+  <!-- ClientSkins\ is a separate net472 BepInEx/Unity plugin (L96Skins.csproj): keep it out of the server dll too -->
+  <ItemGroup>
+    <Compile Remove="ClientSkins\**" />
+    <EmbeddedResource Remove="ClientSkins\**" />
+    <None Remove="ClientSkins\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- SPT 4.1.x from NuGet (compile-time only, not copied to the output) -->
+    <PackageReference Include="SPTarkov.Server.Core" Version="4.1.*" ExcludeAssets="runtime" />
+    <PackageReference Include="SPTarkov.DI" Version="4.1.*" ExcludeAssets="runtime" />
+    <PackageReference Include="SPTarkov.Common" Version="4.1.*" ExcludeAssets="runtime" />
+    <Reference Include="WTTServerCommonLib"><HintPath>$(WttDll)</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+
+  <!-- copy the data folders next to the dll in the output -->
+  <ItemGroup>
+    <None Include="db\**\*.json" CopyToOutputDirectory="PreserveNewest" LinkBase="." />
+    <None Include="bundles\**\*" CopyToOutputDirectory="PreserveNewest" LinkBase="." />
+    <None Include="bundles.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="config.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <Target Name="CheckWtt" BeforeTargets="ResolveAssemblyReferences" Condition="'$(WttDll)' == ''">
+    <Error Text="WTT-ServerCommonLib.dll not found. Copy it from SPT\user\mods\WTT-ServerCommonLib\ into $(MSBuildProjectDirectory)\ (next to this csproj) or into $(MSBuildProjectDirectory)\libs\." />
+  </Target>
+
+  <!-- also build + install the client plugin (zoom sound of the L96 scope). Skipped when the game folder / BepInEx is not found; a failure there only warns. -->
+  <Target Name="BuildClientPlugin" AfterTargets="Build" Condition="Exists('Client\L96ScopeSound.csproj') And Exists('$(GameDir)\BepInEx\core\BepInEx.dll')">
+    <Exec Command="dotnet build &quot;Client\L96ScopeSound.csproj&quot; -c Release -p:GameDir=&quot;$(GameDir)&quot;" ContinueOnError="true" />
+    <Message Importance="high" Text="L96 client plugin built and copied to $(GameDir)\BepInEx\plugins\L96ScopeSound" />
+  </Target>
+  <!-- also build + install the skins client plugin (L96Skins.dll). Same GameDir; a failure there only warns. -->
+  <Target Name="BuildSkinsPlugin" AfterTargets="Build" Condition="Exists('ClientSkins\L96Skins.csproj') And Exists('$(GameDir)\BepInEx\core\BepInEx.dll')">
+    <Exec Command="dotnet build &quot;ClientSkins\L96Skins.csproj&quot; -c Release -p:EftDir=&quot;$(GameDir)&quot;" ContinueOnError="true" />
+  </Target>
+  <Target Name="WarnNoGameDir" AfterTargets="Build" Condition="!Exists('$(GameDir)\BepInEx\core\BepInEx.dll')">
+    <Warning Text="L96 client plugin (Client\) NOT built: BepInEx not found in GameDir '$(GameDir)'. Pass /p:GameDir=&quot;path\to\EscapeFromTarkov&quot;." />
+  </Target>
+</Project>

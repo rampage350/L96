@@ -1,0 +1,48 @@
+{
+  "a138ebc84b7f473339d186ed": {
+    "itemTplToClone": "5dff77c759400025ea5150cf",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "mods/l96_front_sight.bundle",
+        "rcid": ""
+      },
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.2
+    },
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "fleaPriceRoubles": 6000,
+    "handbookPriceRoubles": 5000,
+    "locales": {
+      "en": {
+        "name": "L96 Front Sight",
+        "shortName": "L96 FS",
+        "description": "Front sight post for the L96."
+      }
+    }
+  },
+  "f3d0ac284553b9776aaadae4": {
+    "itemTplToClone": "5dff77c759400025ea5150cf",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "mods/l96_bipod_mount.bundle",
+        "rcid": ""
+      },
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.2
+    },
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "fleaPriceRoubles": 12000,
+    "handbookPriceRoubles": 10000,
+    "locales": {
+      "en": {
+        "name": "L96 Bipod Mount",
+        "shortName": "L96 BM",
+        "description": "Fore-end mount for bipods on the L96."
+      }
+    }
+  }
+}

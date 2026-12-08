@@ -1,0 +1,62 @@
+{
+  "manifest": [
+    {
+      "key": "weapons/l96.bundle",
+      "dependencyKeys": [
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+        "assets/systems/effects/heathaze/defaultheathaze.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "shaders"
+      ]
+    },
+    {
+      "key": "mags/mag_l96_standard.bundle",
+      "dependencyKeys": [
+        "weapons/l96.bundle",
+        "shaders"
+      ]
+    },
+    {
+      "key": "mags/mag_l96_large_mag.bundle",
+      "dependencyKeys": [
+        "weapons/l96.bundle",
+        "shaders"
+      ]
+    },
+    {
+      "key": "mods/l96_front_sight.bundle",
+      "dependencyKeys": [
+        "weapons/l96.bundle",
+        "shaders"
+      ]
+    },
+    {
+      "key": "mods/l96_bipod_mount.bundle",
+      "dependencyKeys": [
+        "weapons/l96.bundle",
+        "shaders"
+      ]
+    },
+    {
+      "key": "skins/skin_l96_dragonlore.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "skins/skin_l96_asimov.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "skins/skin_l96_atheris.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    }
+  ]
+}

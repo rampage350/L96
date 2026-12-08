@@ -1,0 +1,26 @@
+{
+  "b99d7f2a0296ba0c2811a403": {
+    "itemTplToClone": "5bfea6e90db834001b7347f3",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "weapons/l96.bundle",
+        "rcid": ""
+      },
+      "Weight": 6.5,
+      "ExaminedByDefault": true,
+      "Width": 6,
+      "Height": 1
+    },
+    "parentId": "5447b6254bdc2dc3278b4568",
+    "handbookParentId": "5b5f798886f77447ed5636b5",
+    "fleaPriceRoubles": 350000,
+    "handbookPriceRoubles": 300000,
+    "locales": {
+      "en": {
+        "name": "L96 AWP 7.62x51 NATO Bolt-Action Sniper rifle",
+        "shortName": "L96",
+        "description": "British bolt-action sniper rifle chambered in 7.62x51mm NATO. Effective range about 1,100 m."
+      }
+    }
+  }
+}

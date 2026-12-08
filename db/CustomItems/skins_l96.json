@@ -1,0 +1,95 @@
+{
+  "6a1d3c7e9b2f4a60315d8f01": {
+    "itemTplToClone": "6388c4ac8d895f557a0c6515",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "skins/skin_l96_dragonlore.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "skins/skin_l96_dragonlore.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.01,
+      "Width": 1,
+      "Height": 1,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 0
+    },
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "fleaPriceRoubles": 135000,
+    "handbookPriceRoubles": 90000,
+    "locales": {
+      "en": {
+        "name": "L96 skin: Dragon Lore",
+        "shortName": "Dragon Lore",
+        "description": "Gold-and-cream dragon engraving. Goes in the Skin slot of the L96 in the weapon builder."
+      }
+    }
+  },
+  "6a1d3c7e9b2f4a60315d8f02": {
+    "itemTplToClone": "6388c4ac8d895f557a0c6515",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "skins/skin_l96_asimov.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "skins/skin_l96_asimov.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.01,
+      "Width": 1,
+      "Height": 1,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 0
+    },
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "fleaPriceRoubles": 90000,
+    "handbookPriceRoubles": 60000,
+    "locales": {
+      "en": {
+        "name": "L96 skin: Asimov",
+        "shortName": "Asimov",
+        "description": "White and orange industrial livery. Goes in the Skin slot of the L96 in the weapon builder."
+      }
+    }
+  },
+  "6a1d3c7e9b2f4a60315d8f03": {
+    "itemTplToClone": "6388c4ac8d895f557a0c6515",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "skins/skin_l96_atheris.bundle",
+        "rcid": ""
+      },
+      "UsePrefab": {
+        "path": "skins/skin_l96_atheris.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.01,
+      "Width": 1,
+      "Height": 1,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 0
+    },
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "fleaPriceRoubles": 90000,
+    "handbookPriceRoubles": 60000,
+    "locales": {
+      "en": {
+        "name": "L96 skin: Atheris",
+        "shortName": "Atheris",
+        "description": "Dark blue body with green snake scales. Goes in the Skin slot of the L96 in the weapon builder."
+      }
+    }
+  }
+}

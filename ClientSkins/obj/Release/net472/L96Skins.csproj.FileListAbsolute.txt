@@ -1,0 +1,5 @@
+E:\RANDOM BULL\GAMES\TARKOV MOD\TEST\L96_AWP\ClientSkins\bin\Release\net472\L96Skins.dll
+E:\RANDOM BULL\GAMES\TARKOV MOD\TEST\L96_AWP\ClientSkins\obj\Release\net472\L96Skins.csproj.AssemblyReference.cache
+E:\RANDOM BULL\GAMES\TARKOV MOD\TEST\L96_AWP\ClientSkins\obj\Release\net472\L96Skins.GeneratedMSBuildEditorConfig.editorconfig
+E:\RANDOM BULL\GAMES\TARKOV MOD\TEST\L96_AWP\ClientSkins\obj\Release\net472\L96Skins.csproj.CoreCompileInputs.cache
+E:\RANDOM BULL\GAMES\TARKOV MOD\TEST\L96_AWP\ClientSkins\obj\Release\net472\L96Skins.dll
